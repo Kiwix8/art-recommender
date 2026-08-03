@@ -21,7 +21,7 @@ public class TmdbTest {
         DatabaseManager db = new DatabaseManager();
         db.createTable();
 
-        int totalPages = 100;
+        int totalPages = 500;
         int totalInserted = 0;
 
         for (int page = 1; page <= totalPages; page++) {
@@ -43,6 +43,7 @@ public class TmdbTest {
             }
 
             System.out.println("Page " + page + " insérée");
+            Thread.sleep(50);
         }
 
         System.out.println("Fini, " + totalInserted + " films insérés en tout.");
